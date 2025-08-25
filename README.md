@@ -19,63 +19,50 @@ Script para obtener respuestas de **Kahoot** de 3 formas:
    Verifica con:  
    ```bash
    python --version
+   bash
+   
 Entorno virtual (opcional)
 
-bash
-Copy
-Edit
-python -m venv venv
-venv\Scripts\activate      # Windows
-source venv/bin/activate   # Linux/Mac
+   ```bash
+   python -m venv venv
+   venv\Scripts\activate      # Windows
+   source venv/bin/activate   # Linux/Mac
+```
+   
 Dependencias
-Instálalas manualmente:
-
-bash
-Copy
-Edit
+   Instálalas manualmente:
+```
 pip install playwright requests colorama
+```
 O con el archivo requirements.txt:
-
-bash
-Copy
-Edit
+```
 pip install -r requirements.txt
+```
 Contenido de requirements.txt:
-
-nginx
-Copy
-Edit
+```
 playwright
 requests
 colorama
+```
 Instalar navegadores de Playwright
-
-bash
-Copy
-Edit
+```
 playwright install
+```
 ▶️ Uso
 Ejecuta el script:
-
-bash
-Copy
-Edit
+```
 python kahoot_helper.py
+```
 Se pedirá:
-
-java
-Copy
-Edit
+```
 Pon el UUID o PIN del kahoot ('exit' para salir):
-Si ingresas un UUID (ej: eb8e6cc3-f9e7-4df1-b8d2-dd81351ecef5) → obtiene respuestas vía API pública.
+```
+- Si ingresas un UUID (ej: eb8e6cc3-f9e7-4df1-b8d2-dd81351ecef5) → obtiene respuestas vía API pública.
 
-Si ingresas un PIN numérico → intenta modo privado y, si falla, inicia hosted en vivo (abre Chromium).
+- Si ingresas un PIN numérico → intenta modo privado y, si falla, inicia hosted en vivo (abre Chromium).
 
 Ejemplo en vivo:
-
-css
-Copy
-Edit
+```
 🙋 Unido a la partida como John
 ⏳ Esperando preguntas...
 
@@ -90,6 +77,7 @@ Index: 1
 
 ✅ Respuesta(s) correcta(s):
    Odysseus
+```
 🎨 Colores en consola
 Rojo / Azul / Amarillo / Verde → opciones.
 
@@ -102,8 +90,6 @@ Amarillo → advertencias.
 🌐 Pollinations.AI
 Se consulta Pollinations.AI para sugerir respuestas.
 No requiere API key, se llama así:
-
-arduino
-Copy
-Edit
+```
 https://text.pollinations.ai/<prompt>
+```
